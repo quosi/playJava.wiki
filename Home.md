@@ -1,0 +1,8 @@
+# Welcome to this Java Mini Game!
+
+Let's plan our project here. 
+
+## ToDo List
+
+1. do your course work - [Java-Grundlagen 1](https://www.linkedin.com/learning/java-grundkurs-1-sprachkonzepte-und-objektorientierte-programmierung/das-java-development-kit-jdk-im-uberblick?u=68873474)
+2. more course work - [Java-Grundlagen 2](https://www.linkedin.com/learning/java-grundkurs-2-programmiertechniken-erweiterte-oop-konzepte-api/willkommen-zu-java-grundkurs-2-programmiertechniken-erweiterte-oop-konzepte-api?u=68873474)
