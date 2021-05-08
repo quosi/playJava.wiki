@@ -16,3 +16,9 @@ Let's plan our project here.
 - https://www.youtube.com/watch?v=UI6lqHOVHic
 - https://www.visual-paradigm.com/guide/uml-unified-modeling-language/how-to-model-mvc-with-uml-sequence-diagram/
 - https://alvinalexander.com/uml/uml-model-view-controller-mvc-diagram/
+
+## Questions
+
+1. How will the Players connect to the Game (Client(s) - Server; Cloud hosting?; Where is the Server running?)
+2. Ask Tony: Recommondation for the next steps for learning
+3. Ask Tony: Examples / Links for games programmed with JavaFX and Vererbung / Klassen
