@@ -10,3 +10,9 @@ Let's plan our project here.
 ## Miro board
 
 [Link to our Miro board](https://miro.com/app/board/o9J_lHxQrZg=/)
+
+## MVC UML resources 
+
+- https://www.youtube.com/watch?v=UI6lqHOVHic
+- https://www.visual-paradigm.com/guide/uml-unified-modeling-language/how-to-model-mvc-with-uml-sequence-diagram/
+- https://alvinalexander.com/uml/uml-model-view-controller-mvc-diagram/
