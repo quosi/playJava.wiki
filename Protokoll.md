@@ -10,3 +10,5 @@
 - FXML in Code mit Annotationen einbinden
 - mit Code steuern & dynamisch handhaben: learning by doing, losprogrammieren
 - Frogger Code: Jason Objekt können wir ignorieren (ist zum Datenaustausch mit Server gedacht)
+- Java Version JDK 16 & IDE: IntelliJ sollten identisch sein 
+- Java FX als externe Library hinzufügen
