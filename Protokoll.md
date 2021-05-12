@@ -5,3 +5,8 @@
 - lieber erstmal alles auf einem Client machen (einfacher) --> wenn man danach alles auf verschiedene Clients auseinander ziehen möchte, wäre das auch möglich (je mehr auf Server schieben, desto mehr Kommunikation aber schwierig)
 - Screenshots der GUI sind für die Präsentation fürs Erste wichtiger als das UML Diagramm
 - erstmal einen Controller erstellen für die Spiellogik
+- lieber irgendwas bauen, was funktioniert und dann nach und nach dazu bauen (möglichst agil) --> UML muss nicht perfekt sein --> ist für uns eher Dokumentation & Plan
+- für Präsentation am Montag reicht nicht funktionsfähiges Mockup aus  --> Konzept soll klar sein
+- FXML in Code mit Annotationen einbinden
+- mit Code steuern & dynamisch handhaben: learning by doing, losprogrammieren
+- Frogger Code: Jason Objekt können wir ignorieren (ist zum Datenaustausch mit Server gedacht)
