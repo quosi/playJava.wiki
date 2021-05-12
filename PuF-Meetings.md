@@ -13,3 +13,4 @@
 - **Java Version JDK 16 & IDE: IntelliJ sollten identisch sein**
 - **Java FX als externe Library hinzufügen**
 - **Idee von Tony(zeitkritisches Element): hot button für Super-Chip (Belohnung für den User, der zuerst klickt)**
+- Frage von Tony: brauchen wir überhaupt einen Chip oder ist nicht ein gefülltes Feld auch schon ein Chip?
