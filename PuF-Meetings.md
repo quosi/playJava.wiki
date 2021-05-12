@@ -14,3 +14,4 @@
 - **Java FX als externe Library hinzufügen**
 - **Idee von Tony(zeitkritisches Element): hot button für Super-Chip (Belohnung für den User, der zuerst klickt)**
 - Frage von Tony: brauchen wir überhaupt einen Chip oder ist nicht ein gefülltes Feld auch schon ein Chip?
+- Termin mit Tony für nächste Woche finden für Vererbung
