@@ -3,7 +3,7 @@ Infos about the tool and frameworks we use for this project. Let's agree on thes
 
 ## Tech Stack in a nutshell
 - Java 16
-- IntelliJ IDE Community Version
+- [IntelliJ IDE Community Edition](https://www.jetbrains.com/de-de/idea/download/)
 - Scene Builder
 
 ## IntelliJ configuration notes
