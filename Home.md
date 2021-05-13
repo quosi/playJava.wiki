@@ -21,6 +21,7 @@ Let's plan our project here.
 
 - use same Java Version within the team --> JDK 16
 - agree on the same IDE within the team --> [IntelliJ Community Edition](https://www.jetbrains.com/de-de/idea/download/)
+- Infos about [IntelliJ configuration for Java 16 an be found on this wiki page](https://github.com/quosi/playJava/wiki/Tech-Stack)
 
 ## Questions
 
