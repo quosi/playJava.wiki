@@ -7,9 +7,10 @@ Infos about the tool and frameworks we use for this project. Let's agree on thes
 - Scene Builder
 
 ## IntelliJ configuration notes
-INFOS <br>
+### INFOS
 - [IntelliJ configuration for Java 16](https://blog.jetbrains.com/idea/2021/03/java-16-and-intellij-idea/)
-<br> SCREENSHOTS <br>
+
+### SCREENSHOTS
 IntelliJ Java 16 config<br>
 ![IntelliJ Java 16 config](https://github.com/quosi/playJava/blob/main/work/images/IntelliJ_config_Update_Java16.png)<br>
 IntelliJ Link to SceneBuilder<br>
