@@ -8,4 +8,4 @@ Infos about the tool and frameworks we use for this project. Let's agree on thes
 
 ## IntelliJ configuration notes
 - [IntelliJ configuration for Java 16](https://blog.jetbrains.com/idea/2021/03/java-16-and-intellij-idea/)
-![IntelliJ Java 16 config](images/IntelliJ1.png)
+![IntelliJ Java 16 config](work/images/IntelliJ_config_Update_Java16.png)
